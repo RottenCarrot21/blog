@@ -1,7 +1,7 @@
 ---
 title: "First Post"
 description: "First Post"
-date: 2025-10-31T19:59:11
+date: 2025-10-31T19:59:11+09:00
 draft: false
 type: posts
 ---
