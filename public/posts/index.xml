@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on rottencarrot21&#39;s website</title>
+    <link>//localhost:1313/posts/</link>
+    <description>Recent content in Posts on rottencarrot21&#39;s website</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 31 Oct 2025 19:59:11 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Post</title>
+      <link>//localhost:1313/posts/firstpost/</link>
+      <pubDate>Fri, 31 Oct 2025 19:59:11 +0000</pubDate>
+      <guid>//localhost:1313/posts/firstpost/</guid>
+      <description>&lt;p&gt;Le first post&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;I am sorry for the ads, if you don&amp;rsquo;t like them, install uBlock Origin&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
